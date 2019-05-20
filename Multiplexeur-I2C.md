@@ -1,7 +1,7 @@
 ## Multiplexeur I2C Adafruit ##
 ### *Adafruit TCA9548A 1-to-8 I2C Multiplexer* ###
 
-![multiplexeur](/images/multiplexeur_i2c/multiplexeur.png)
+[[/images/multiplexeur_i2c/multiplexeur.PNG|multiplexeur]]
 
 > Cette documentation est une traduction libre de la documentation écrite par Adafruit.
 > Vous pourrez la trouver en suivant [ce lien](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-tca9548a-1-to-8-i2c-multiplexer-breakout.pdf?timestamp=1557901314).
@@ -10,8 +10,7 @@ Vous venez de trouver le capteur I2C parfait, et vous voulez en brancher deux ou
 
 ### Présentation ###
 
-
-![multiplexeur presentation](/images/multiplexeur_i2c/multiplexeur_presentation.png)
+[[/images/multiplexeur_i2c/multiplexeur_presentation.PNG|multiplexeur presentation]]
 
 Enfin, un moyen d'obtenir jusqu'à 8 dispositifs I2C de même adresse reliés à un microcontrôleur - ce multiplexeur agit comme un rerouteur, faisant passer les commandes à l'ensemble de pins I2C sélectionné.
 Son utilisation est assez simple : le multiplexeur lui-même est à l'adresse I2C 0x70 (mais peut être réglé de 0x70 à 0x77).
@@ -20,8 +19,7 @@ La puce elle-même est compatible 1.8V - 5V, vous pouvez donc l'utiliser avec n'
 
 ### Pinout ###
 
-
-![multiplexeur pinout](/images/multiplexeur_i2c/multiplexeur_pinout.png)
+[[/images/multiplexeur_i2c/multiplexeur_pinout.PNG|multiplexeur pinout]]
 
 **Pins d'Alimentation :**
 
@@ -51,14 +49,14 @@ Le multiplexeur TCA9548A est intéressant parce qu'il a une adresse I2C (0x70 pa
 Cette petite fonction est utile pour sélectionner le port avec lequel on souhaite discuter :
 
 ```cpp
-	#define TCAADDR 0x70
-	void tcaselect(uint8_t i)
-	{  
-		if (i > 7) return;
-		Wire.beginTransmission(TCAADDR);
-		Wire.write(1 << i);  	
-		Wire.endTransmission();
-	}
+#define TCAADDR 0x70
+void tcaselect(uint8_t i)
+{  
+    if (i > 7) return;
+    Wire.beginTransmission(TCAADDR);
+    Wire.write(1 << i);  	
+    Wire.endTransmission();
+}
 ```
 
 Vous pouvez ensuite appeler de tcaselect(0) à tcaselect(7) pour configurer le multiplexeur. Notez que si vous avez des périphériques I2C avec l'adresse I2C 0x70, vous devrez court-circuiter l'une des broches Addr sur la sortie TCA9548 vers Vin afin d'éviter tout conflit. Étant donné que vous pouvez choisir de 0x70 à 0x77, il suffit d'en trouver une qui est libre et tout est bon.
@@ -70,41 +68,41 @@ Connectez chacun des capteurs à Vin, Ground et utilisez l'un des bus multiplex�
 
 Sur un Arduino, ce que nous utilisons, nous vous suggérons d'exécuter ce script scanner pratique qui vous indiquera ce qui a eté détecté.
 ```cpp
-	/*
-	 * TCA9548 I2CScanner.pde -- I2C bus scanner for Arduino
-	 * 
-	 * Based on code c. 2009, Tod E. Kurt, http://todbot.com/blog/
-	 * 
-	 */
+/*
+* TCA9548 I2CScanner.pde -- I2C bus scanner for Arduino
+* 
+* Based on code c. 2009, Tod E. Kurt, http://todbot.com/blog/
+* 
+*/
 	
-	#include "Wire.h"
-	extern "C" {
-	#include "utility/twi.h"
-	}
+#include "Wire.h"
+extern "C" {
+#include "utility/twi.h"
+}
 	
-	#define TCAADDR 0x70
+#define TCAADDR 0x70
 	
-	void tcaselect(uint8_t i)
-	{
-	  if(i>7) return;
-	  Wire.beginTransmission(TCAADDR);
-	  Wire.write(1<<i);
-	  Wire.endTransmission();
-	}
+void tcaselect(uint8_t i)
+{
+    if(i>7) return;
+    Wire.beginTransmission(TCAADDR);
+    Wire.write(1<<i);
+    Wire.endTransmission();
+}
 	
 	
-	void setup() {
-	  // put your setup code here, to run once:
-	  while(!Serial);
-	  delay(1000),
+void setup() {
+// put your setup code here, to run once:
+while(!Serial);
+delay(1000),
 	
-	  Wire.begin();
+Wire.begin();
 	
-	  Serial.begin(9600);
-	  Serial.println("\TCAScanner ready!");
+Serial.begin(9600);
+Serial.println("\TCAScanner ready!");
 	
-	  for (uint8_t t=0; t<8; t++)
-	  {
+for (uint8_t t=0; t<8; t++)
+{
 	    tcaselect(t);
 	    Serial.print("TCA Port #"); Serial.println(t);
 	
@@ -132,7 +130,7 @@ Vous pouvez retrouver ce code dans le fichier `scanner_i2c_multiplexeur.ino`.
 
 En exécutant le code ci-dessus vous obtiendrez :
 
-![multiplexeur exemple](/images/multiplexeur_i2c/multiplexeur_exemple.png)
+[[/images/multiplexeur_i2c/multiplexeur_exemple.PNG|multiplexeur exemple]]
 
 Ensuite, vous devrez ajuster n'importe quel code que vous avez pour sélectionner le bon port multiplexé ! Assurez-vous avant d'interroger un capteur que vous appelez tcaselect pour obtenir le bon !
 
@@ -172,11 +170,11 @@ Ce n'est pas un bloc qui va renvoyer une valeur, il est donc normal de n'avoir q
 
 On obtient donc dans mBlock le bloc suivant :
 
-![multiplexeur bloc](/images/multiplexeur_i2c/multiplexeur_bloc.png)
+[[/images/multiplexeur_i2c/multiplexeur_bloc.PNG|multiplexeur bloc]]
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-![multiplexeur exemple bloc](/images/multiplexeur_i2c/multiplexeur_exemple_bloc.png)
+[[/images/multiplexeur_i2c/multiplexeur_exemple_bloc.PNG|multiplexeur exemple bloc]]
 
 Dans cet exemple on a le multiplexeur I2C branché sur un port I2C configuré à l'adresse 0x70, et 2 capteurs de couleurs branchés sur deux ports différents du multiplexeur I2C. On affiche sur l'écran LCD la valeur du rouge renvoyée par le premier capteur de couleur sur la première ligne, et la valeur du rouge renvoyée par le second capteur de couleur sur la deuxième.
 
@@ -184,4 +182,4 @@ Dans cet exemple on a le multiplexeur I2C branché sur un port I2C configuré à
 
 * [TCA9548A datasheet](https://adafru.it/id8) (https://adafru.it/id8)
 * [Fritzing object in the Adafruit Fritzing Library](https://adafru.it/aP3) (https://adafru.it/aP3)
-* [EagleCAD PCB files on GitHub (https://adafru.it/rzF)](https://adafru.it/rzF)
+* [EagleCAD PCB files on GitHub ](https://adafru.it/rzF) (https://adafru.it/rzF)
