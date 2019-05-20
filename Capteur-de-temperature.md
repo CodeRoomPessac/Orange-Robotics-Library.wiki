@@ -1,15 +1,13 @@
 # Capteur de Température #
 ###*Grove - Infrared Temperature Sensor*###
 
-![capteur temp](/images/capteur_temp/capteur_temp.jpg)
+[[/images/capteur_temp/capteur_temp.jpg|capteur temp]]
 
 ### Fonction ###
 
 Ce capteur infrarouge peut mesurer des températures allant de -10 à +100°C, avec une précision de plus ou moins 2°C. 116 éléments de thermocouple entrent dans sa conception : la tension délivrée est proportionnelle à la température mesurée.
  
 *Dans le cadre de la Robocup, ce capteur sera utile pour l’épreuve de rescue Maze pour l’identification de victimes, car certaines de celles-ci seront chauffées entre 28 et 40°C et au moins de 10°C de plus que la température ambiante.*
-
-
 
 ### Spécifications ###
 
@@ -20,12 +18,11 @@ Ce capteur infrarouge peut mesurer des températures allant de -10 à +100°C, a
 - Distance nominale de mesure : 9 cm	
 - Dimensions : 40 x 20 x 13 mm
 
-
 ### Calibrage du capteur ###
 
 Brancher le capteur sur le shield Grove, sur une entrée analogique (Ax).
 
-![connect capteur temp](/images/capteur_temp/connect_capteur_temp.jpg)
+[[/images/capteur_temp/connect_capteur_temp.jpg|connect capteur temp]]
 
 Vous devrez ensuite calibrer le capteur de température, en effet on ne peut pas être certains que tous les capteurs sont exactement les mêmes. Ouvrez donc le programme de test `capteur_temp_calib.ino` (on ne s'en servira que pour ça).
 
@@ -33,8 +30,8 @@ Vous devrez ensuite calibrer le capteur de température, en effet on ne peut pas
 
 Mettre le capteur à température ambiante pendant 5 minutes puis ouvrir le moniteur de série et régler le code comme ci-dessous pour que la tension affichée dans le moniteur de série soit de 0.000V (et ainsi la température mesurée de l’objet est égale à la température ambiante).
 
-![capteur temp code 1](/images/capteur_temp/capteur_temp_code_1.jpg)
-![capteur temp serialmonitor](/images/capteur_temp/capteur_temp_serialmonitor.jpg)
+[[/images/capteur_temp/capteur_temp_code_1.jpg|capteur temp code 1]]
+[[/images/capteur_temp/capteur_temp_serialmonitor.jpg|capteur temp serialmonitor]]
 
  - **Régler la distance de mesure**
  
@@ -103,10 +100,10 @@ C'est un capteur, il est donc normal de n'avoir que des blocs en lecture ("r" co
 
 On obtient donc dans mBlock les blocs suivants :
 
-![capteur temp blocs](/images/capteur_temp/capteur_temp_blocs.png)
+[[/images/capteur_temp/capteur_temp_blocs.PNG|capteur temp blocs]]
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-![capteur temp exemple](/images/capteur_temp/capteur_temp_exemple.png)
+[[/images/capteur_temp/capteur_temp_exemple.PNG|capteur temp exemple]]
 
 Dans cet exemple le capteur est branché sur les pins A0 et A1. On affiche sur l'écran LCD la valeur de la température ambiante sur la première ligne, et la valeur de la température de l'objet sur la deuxième.
