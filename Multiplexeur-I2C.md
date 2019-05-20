@@ -52,8 +52,8 @@ Cette petite fonction est utile pour sélectionner le port avec lequel on souhai
 #define TCAADDR 0x70
 void tcaselect(uint8_t i)
 {  
-    if (i > 7) return;
-    Wire.beginTransmission(TCAADDR);
+	if (i > 7) return;
+	Wire.beginTransmission(TCAADDR);
     Wire.write(1 << i);  	
     Wire.endTransmission();
 }
@@ -84,26 +84,26 @@ extern "C" {
 	
 void tcaselect(uint8_t i)
 {
-    if(i>7) return;
-    Wire.beginTransmission(TCAADDR);
-    Wire.write(1<<i);
-    Wire.endTransmission();
+	if(i>7) return;
+	Wire.beginTransmission(TCAADDR);
+	Wire.write(1<<i);
+	Wire.endTransmission();
 }
 	
 	
 void setup() {
-// put your setup code here, to run once:
-while(!Serial);
-delay(1000),
+	// put your setup code here, to run once:
+	while(!Serial);
+	delay(1000),
 	
-Wire.begin();
+	Wire.begin();
 	
-Serial.begin(9600);
-Serial.println("\TCAScanner ready!");
+	Serial.begin(9600);
+	Serial.println("\TCAScanner ready!");
 	
-for (uint8_t t=0; t<8; t++)
-{
-	    tcaselect(t);
+	for (uint8_t t=0; t<8; t++)
+	{
+		tcaselect(t);
 	    Serial.print("TCA Port #"); Serial.println(t);
 	
 	    for (uint8_t addr = 0; addr<=127; addr++) 
@@ -121,8 +121,7 @@ for (uint8_t t=0; t<8; t++)
 	}
 	
 	void loop() {
-	  // put your main code here, to run repeatedly:
-	
+	// put your main code here, to run repeatedly:
 	}
 ```
 
@@ -136,28 +135,28 @@ Ensuite, vous devrez ajuster n'importe quel code que vous avez pour sélectionne
 
 ### Création des blocs mBlock ###
 
-			[
-			"w",
-			"Multiplexeur I2C : Port %n à l'adresse %n",
-			"Multiplexeur I2C",
-			"0",
-			"0x70",
-			{
-				"setup":"",
-				"inc":"\n#include <Wire.h>\n",
-				"def":"\n
-						#define TCAADDR {1}\n
-						void tcaselect(uint8_t i)
-						{
-							if(i>7) return;
-							Wire.beginTransmission(TCAADDR);
-							Wire.write(1<<i);
-							Wire.endTransmission();
-						}\n",
-				"work":"tcaselect({0});\n",
-				"loop":""
-			}
-		],
+	[
+		"w",
+		"Multiplexeur I2C : Port %n à l'adresse %n",
+		"Multiplexeur I2C",
+		"0",
+		"0x70",
+		{
+			"setup":"",
+			"inc":"\n#include <Wire.h>\n",
+			"def":"\n
+					#define TCAADDR {1}\n
+					void tcaselect(uint8_t i)
+					{
+						if(i>7) return;
+						Wire.beginTransmission(TCAADDR);
+						Wire.write(1<<i);
+						Wire.endTransmission();
+					}\n",
+			"work":"tcaselect({0});\n",
+			"loop":""
+		}
+	],
 
 Ce n'est pas un bloc qui va renvoyer une valeur, il est donc normal de n'avoir qu'un bloc en écriture ("w" comme write).
 

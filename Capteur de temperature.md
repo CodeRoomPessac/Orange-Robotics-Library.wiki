@@ -47,14 +47,14 @@ La méthode de mesure spécifique consiste à remplir de glace et d'eau un réci
 Pour que ces résultats de calibrage soient utilisés par les blocs de la librairie, il faut modifier le fichier `OF_TempSensor.h` de la même manière que vous avez modifié le fichier `capteur_temp_calib.ino`.
 
 ```cpp
-	inline Temp_sensor::Temp_sensor() : 
-		temp_calibration(0), temperature_range(10), 
-		offset_vol(0.014), tempValue(0), 
-		objtValue(0), current_temp(0),
-		temp(0), temp1(0), temp2(0), temp3(0),
-		reference_vol(0.500), clear_num(0), 
-		R(0), voltage(0)
-	{}
+inline Temp_sensor::Temp_sensor() : 
+	temp_calibration(0), temperature_range(10), 
+	offset_vol(0.014), tempValue(0), 
+	objtValue(0), current_temp(0),
+	temp(0), temp1(0), temp2(0), temp3(0),
+	reference_vol(0.500), clear_num(0), 
+	R(0), voltage(0)
+{}
 ```
 
 Remplacer la valeur de `offset_vol` par celle mesurée lors du calibrage.
