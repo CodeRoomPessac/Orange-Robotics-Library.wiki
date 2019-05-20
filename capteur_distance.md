@@ -1,5 +1,5 @@
 # Capteur de Distance #
-###*Grove - Ultrasonic Ranger*###
+### *Grove - Ultrasonic Ranger* ###
 
 ![capteur distance](/images/capteur_distance/capteur_distance.jpg)
 
