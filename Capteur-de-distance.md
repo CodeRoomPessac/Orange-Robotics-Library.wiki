@@ -1,7 +1,7 @@
 # Capteur de Distance #
 ### *Grove - Ultrasonic Ranger* ###
 
-![capteur distance](/images/capteur_distance/capteur_distance.jpg)
+[[/images/capteur_distance/capteur_distance.jpg|capteur distance]]
 
 ### Fonction ###
 
@@ -26,7 +26,7 @@ En pratique, ce petit module est capable de vous garantir une performance d’un
 
 Brancher le capteur sur le shield Grove, sur une entrée digitale (Dx).
 
-![capteur distance connect](/images/capteur_distance/connect_capteur_distance.jpg)
+[[/images/capteur_distance/connect_capteur_distance.jpg|capteur distance connect]]
 
 ### Création des blocs mBlock ###
 
@@ -55,10 +55,10 @@ C'est un capteur, il est donc normal de n'avoir qu'un bloc en lecture ("r" comme
 
 On obtient donc dans mBlock le bloc suivant :
 
-![capteur distance bloc](/images/capteur_distance/capteur_distance_bloc.jpg)
+[[/images/capteur_distance/capteur_distance_bloc.jpg|capteur distance bloc]]
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-![capteur distance exemple](/images/capteur_distance/capteur_distance_exemple.jpg)
+[[/images/capteur_distance/capteur_distance_exemple.jpg|capteur distance exemple]]
 
 Dans cet exemple le capteur est branché sur la pin D8. On affiche sur l'écran LCD la valeur de la distance mesurée sur la première ligne.
