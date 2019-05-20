@@ -18,7 +18,6 @@ Vous écrivez simplement un octet avec le numéro de sortie du multiplexeur dés
 La puce elle-même est compatible 1.8V - 5V, vous pouvez donc l'utiliser avec n'importe quel niveau logique.
 
 ### Pinout ###
-
 [[/images/multiplexeur_i2c/multiplexeur_pinout.PNG|multiplexeur pinout]]
 
 **Pins d'Alimentation :**
@@ -52,8 +51,8 @@ Cette petite fonction est utile pour sélectionner le port avec lequel on souhai
 #define TCAADDR 0x70
 void tcaselect(uint8_t i)
 {  
-	if (i > 7) return;
-	Wire.beginTransmission(TCAADDR);
+    if (i > 7) return;
+    Wire.beginTransmission(TCAADDR);
     Wire.write(1 << i);  	
     Wire.endTransmission();
 }
@@ -116,13 +115,13 @@ void setup() {
 	        Serial.print("Found I2C 0x"); Serial.println(addr,HEX);
 	      }
 	    }
-	  }
-	  Serial.println("\ndone");
 	}
+	Serial.println("\ndone");
+}
 	
-	void loop() {
-	// put your main code here, to run repeatedly:
-	}
+void loop() {
+// put your main code here, to run repeatedly:
+}
 ```
 
 Vous pouvez retrouver ce code dans le fichier `scanner_i2c_multiplexeur.ino`.
