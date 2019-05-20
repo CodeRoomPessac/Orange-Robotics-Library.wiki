@@ -1,7 +1,7 @@
 # Capteur de Réflexion Infrarouge #
 ###*Grove - Infrared Reflective Sensor*###
 
-![capteur reflexion](/images/capteur_reflexion/capteur_reflexion.jpg)
+[[/images/capteur_reflexion/capteur_reflexion.jpg|capteur reflexion]]
 
 ### Fonction ###
 
@@ -23,20 +23,20 @@ Lorsque la lumière réfléchie est détectée, une sortie numérique LOW (ou bi
 - Longueur d'onde maximale d'émission de lumière (LED infrarouge) : 940 nm
 - Poids : 4 g
 
-![capteur reflexion front](/images/capteur_reflexion/capteur_reflexion_front.jpg)
+[[/images/capteur_reflexion/capteur_reflexion_front.jpg|capteur reflexion front]]
 
 
 ### Calibrage du capteur ###
 
 Brancher le capteur sur le shield Grove, sur une entrée digitale (Dx).
 
-![capteur reflexion calib1](/images/capteur_reflexion/capteur_reflexion_calib1.jpg)
+[[/images/capteur_reflexion/capteur_reflexion_calib1.jpg|capteur reflexion calib1]]
 
 Connectez le capteur réflectif à n'importe quel port digital.
 Placez ce capteur 12 mm au-dessus du papier blanc (ou d'une autre couleur vive).
 Régler le potentiomètre à l'aide d'un tournevis pour modifier la sensibilité du photodétecteur à réflexion, jusqu'à ce que le voyant LED s'allume. En tournant dans le sens des aiguilles d'une montre, le capteur photoélectrique à réflexion sera plus sensible à la lumière.
 
-![capteur reflexion calib2](/images/capteur_reflexion/capteur_reflexion_calib2.jpg)
+[[/images/capteur_reflexion/capteur_reflexion_calib2.jpg|capteur reflexion calib2]]
 
 Respectez la distance verticale, déplacez le capteur horizontalement vers la ligne noire. Le voyant lumineux doit s'éteindre au-dessus de la ligne noire. S'il est toujours allumé, régler le potentiomètre jusqu'à ce qu'il soit éteint.
 
@@ -64,10 +64,10 @@ C'est un capteur, il est donc normal de n'avoir qu'un bloc en lecture ("r" comme
 
 On obtient donc dans mBlock le bloc suivant :
 
-![capteur reflexion bloc](/images/capteur_reflexion/capteur_reflexion_bloc.jpg)
+[[/images/capteur_reflexion/capteur_reflexion_bloc.jpg|capteur reflexion bloc]]
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-![capteur reflexion exemple](/images/capteur_reflexion/capteur_reflexion_exemple.jpg)
+[[/images/capteur_reflexion/capteur_reflexion_exemple.jpg|capteur reflexion exemple]]
 
 Dans cet exemple le capteur est branché sur la pin D8. On affiche sur l'écran LCD la valeur du capteur de ligne sur la première ligne.
