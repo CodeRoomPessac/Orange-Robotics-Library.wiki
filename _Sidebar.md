@@ -1,5 +1,7 @@
 # Wiki
 
+* [Home](https://github.com/CodeRoomPessac/OF_robotics_lib/wiki)
+
 ### Capteurs
 * [Capteur de Distance](https://github.com/CodeRoomPessac/OF_robotics_lib/wiki/Capteur-de-distance)
 * [Capteur de Réflexion](https://github.com/CodeRoomPessac/OF_robotics_lib/wiki/Capteur-de-reflexion)
