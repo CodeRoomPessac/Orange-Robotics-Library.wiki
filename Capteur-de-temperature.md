@@ -1,5 +1,5 @@
 # Capteur de Température #
-###*Grove - Infrared Temperature Sensor*###
+### *Grove - Infrared Temperature Sensor* ###
 
 [[/images/capteur_temp/capteur_temp.jpg|capteur temp]]
 
