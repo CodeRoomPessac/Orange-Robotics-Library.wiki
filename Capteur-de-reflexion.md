@@ -1,5 +1,5 @@
 # Capteur de Réflexion Infrarouge #
-###*Grove - Infrared Reflective Sensor*###
+### *Grove - Infrared Reflective Sensor* ###
 
 [[/images/capteur_reflexion/capteur_reflexion.jpg|capteur reflexion]]
 
