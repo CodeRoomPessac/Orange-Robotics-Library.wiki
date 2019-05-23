@@ -37,7 +37,7 @@ Brancher le capteur sur le shield Grove, sur une entrée digitale (Dx).
 		"8",
 		{
 			"setup":"",
-			"inc":"#include \"OF_Ultrasonic.h\"\n",
+			"inc":"#include \"capteur_ultrason.h\"\n",
 			"def":"Ultrasonic ultrasonic_{0}({0});\n",
 			"work":"ultrasonic_{0}.MeasureInCentimeters()",
 			"loop":""
@@ -46,7 +46,7 @@ Brancher le capteur sur le shield Grove, sur une entrée digitale (Dx).
 
 C'est un capteur, il est donc normal de n'avoir qu'un bloc en lecture ("r" comme read). Le capteur utilise une pin digitale.
 
- - **inc :** On inclue la librairie `OF_Ultrasonic.h`
+ - **inc :** On inclue la librairie `capteur_ultrason.h`
  - **def :** On défini un objet de type Ultrasonic
  - **work :** On utilise la méthode `MeasureInCentimeters()` pour récupérer la distance mesurée par le capteur en cm
 
@@ -59,6 +59,6 @@ On obtient donc dans mBlock le bloc suivant :
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-[[/images/capteur_distance/capteur_distance_exemple.jpg|capteur distance exemple]]
+[[/images/capteur_distance/capteur_distance_exemple.PNG|capteur distance exemple]]
 
 Dans cet exemple le capteur est branché sur la pin D8. On affiche sur l'écran LCD la valeur de la distance mesurée sur la première ligne.
