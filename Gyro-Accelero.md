@@ -1,7 +1,7 @@
 # Accéléromètre & Gyromètre #
 ### *Grove - 6-Axis Accelerometer&Gyroscope* ###
 
-[[/images/gyro-accelero/gyro-accelero.jpg|gyro accelero]]
+[[/images/gyro_accelero/gyro_accelero.jpg|gyro accelero]]
 
 Ce tout petit module accéléromètre compatible Grove offre 6 axes de mesure (Accélération linéaire et vitesse angulaire) dont vous pourrez déterminer les degrés de sensibilité, pour l’accéléromètre comme le gyroscope.
 Très précis, l’accéléromètre Grove n’en est pas moins extrêmement économe avec sa puce numérique LSM6DS3 de STMicroelectronics.
@@ -25,7 +25,7 @@ Très précis, l’accéléromètre Grove n’en est pas moins extrêmement éco
 
 Brancher le capteur sur le shield Grove, sur un port I2C.
 
-[[/images/gyro-accelero/gyro_accelero_connect.jpg|gyro accelero connect]]
+[[/images/gyro_accelero/gyro_accelero_connect.jpg|gyro accelero connect]]
 
 ### Création des blocs mBlock ###
 
@@ -48,7 +48,7 @@ C'est un capteur, il est donc normal de n'avoir qu'un bloc en lecture ("r" comme
  - **inc :** On inclue la librairie `gyro_accelero.h`
  - **def :** On défini un objet `LSM6DS3` à l'adresse I2C du composant (0x6A)
  - **setup :** On appelle la méthode `begin()` de l'objet `LSM6DS3` afin d'initialiser le composant
- - **work :** On utilise la méthode `mblocCall(int input)` qui permet de choisir la méthode qu'on veut appeler et ainsi la valeur que va retourner le bloc. On peut choisir entre 8 méhodes différentes :
+ - **work :** On utilise la méthode `mblocCall(int input)` qui permet de choisir la méthode qu'on veut appeler et ainsi la valeur que va retourner le bloc. On peut choisir entre 8 méthodes différentes :
 
 	- 1 : `readFloatAccelX()` -> Accélération linéaire selon X
 	- 2 : `readFloatAccelY()` -> Accélération linéaire selon Y
@@ -63,10 +63,10 @@ C'est un capteur, il est donc normal de n'avoir qu'un bloc en lecture ("r" comme
 
 On obtient donc dans mBlock le bloc suivant :
 
-[[/images/gyro-accelero/gyro_accelero_bloc.jpg|gyro accelero bloc]]
+[[/images/gyro_accelero/gyro_accelero_bloc.jpg|gyro accelero bloc]]
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-[[/images/gyro-accelero/gyro_accelero_exemple.jpg|gyro accelero exemple]]
+[[/images/gyro_accelero/gyro_accelero_exemple.PNG|gyro accelero exemple]]
 
 Dans cet on affiche sur l'écran LCD la valeur de l'accélération en X sur la première ligne, et la valeur de la vitesse angulaire en X sur la seconde.
