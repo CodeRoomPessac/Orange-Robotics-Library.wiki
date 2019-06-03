@@ -59,6 +59,6 @@ On obtient donc dans mBlock le bloc suivant :
 
 Ce qui nous permet de réaliser le petit programme suivant :
 
-[[/images/capteur_distance/capteur_distance_exemple.PNG|capteur distance exemple]]
+[[/images/capteur_distance/capteur_distance_exemple.jpg|capteur distance exemple]]
 
 Dans cet exemple le capteur est branché sur la pin D8. On affiche sur l'écran LCD la valeur de la distance mesurée sur la première ligne.
